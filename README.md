@@ -5,3 +5,4 @@
 #### Projects
 
 - **[AgentTraceViewer](https://github.com/Ye-LuoSheng/AgentTraceViewer)** — 在本机读取 Antigravity、DeepSeek DSH 和 Codex 的会话日志，把 Agent 每一步调用了哪些工具、花了多久、用了多少 Token 画成图。
+  [Latest Release](https://github.com/Ye-LuoSheng/AgentTraceViewer/releases/latest) · [中文文档](https://github.com/Ye-LuoSheng/AgentTraceViewer/blob/main/README.md) · [English](https://github.com/Ye-LuoSheng/AgentTraceViewer/blob/main/README.en.md)
